@@ -28,16 +28,13 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://www.pascal.app/editor"><img src="https://www.itssudhir.com/projects/pascal/home-thumbnail.jpg" alt="Pascal Editor preview" width="260"><br><strong>Pascal Editor</strong></a></td>
-<td align="center" width="33%"><a href="https://in3d.itssudhir.com/"><img src="https://www.itssudhir.com/projects/in3d/in3d.webp" alt="In3D model review workspace" width="260"><br><strong>In3D</strong></a></td>
 <td align="center" width="33%"><a href="https://aakaar.itssudhir.com/"><img src="https://www.itssudhir.com/projects/aakaar/aakaar-home.webp" alt="Aakaar product visualization" width="260"><br><strong>Aakaar</strong></a></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="https://isha-nitya.itssudhir.com/"><img src="https://www.itssudhir.com/projects/isha-nitya/cover.png" alt="Isha Nitya mobile application" width="260"><br><strong>Isha Nitya</strong></a></td>
 </tr>
 </table>
 
 ### More projects
 
+- 🧊 **[In3D](https://in3d.itssudhir.com/)** - Inspect 3D models and edit their materials in the browser
 - 🌆 **[Aakriti](https://aakriti-landing.itssudhir.com/)** - Manage 3D assets, materials, and scenes
 - 🍀 **[Clover](https://clover-3d.netlify.app/)**
 
