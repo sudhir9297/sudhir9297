@@ -1,35 +1,36 @@
 # Hi, I'm Sudhir 👋
 
-I build 3D tools for the web with Three.js, React Three Fiber and TypeScript. My recent work helps people plan rooms, edit materials and share 3D assets.
+📍 India | 🧊 Immersive Web Engineer | 🤖 AI + 3D Builder  
 
-## Selected projects
+![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![WebXR](https://img.shields.io/badge/-WebXR-FF6F00?style=flat-square)
+![AI](https://img.shields.io/badge/-AI%20SDK-000000?style=flat-square)
+![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
+![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)
 
-**[Kitchen Configurator](https://kitchen.itssudhir.com/)**  
-Draw a room, arrange cabinet runs and adjust the worktops in an interactive kitchen planner.
+> Building immersive browser experiences, interactive 3D systems, and AI-powered web tools.
 
-**[In3D](https://in3d.itssudhir.com/)**  
-Open a local GLB or glTF file, select a mesh, tune its materials and lighting, and capture a product view.
-
-**[Atlas](https://atlas.itssudhir.com/)**  
-Browse a library of 3D assets with interactive previews. An admin workspace handles uploads, rendering settings and publishing.
-
-**[Jiotto Caspita](https://github.com/sudhir9297/jiotto-caspita)**  
-Explore the source for an interactive WebGi visualization of the Jiotto Caspita sports car.
-
-<details>
-<summary>More projects and experiments</summary>
-
+## Current Projects
 - 🏠 **[Isha Nitya](https://isha-nitya.itssudhir.com/)** - A Mobile Application for all Info related to Isha foundation
 - 🌆 **[Aakriti](https://aakriti-landing.itssudhir.com/)** - Manage 3D assets, materials, and scenes
 - 🏠 **[Decordiva](https://decordiva.itssudhir.com/)** - Real-time 3D Bathroom styling experience
 - 🧊 **[Aakaar](https://aakaar.vercel.app/)** - Interactive 3D product visualization platform
 - 👟 **[MyShoeStylist](https://myshoestylist.itssudhir.com/)** - 3D footwear customization interface
 
-### Sandbox projects
+## Sandbox Projects
 - 🧠 **[Scraper](https://scraper-exp.vercel.app/)** - AI-powered web data extraction platform 
 - 🗃 **[Vault Cube](https://github.com/sudhir9297/vault-cube)** - Storage-focused web app with modern auth and backend-driven file operations
 
-### Experiments and archive
+## Experimental / Archive Projects
 - 🌐 **[Decoright-WebXR](https://github.com/sudhir9297/Decoright-Webxr)** - WebXR-ready immersive 3D decor experience in the browser
 - 📱 **[Decoright](https://github.com/sudhir9297/Decoright)** - Mobile 3D decor preview app built with React Native + Three.js
 - 🎬 **[Ruin Polygon Runway](https://github.com/sudhir9297/Ruin-polygon-runway)** - Stylized 3D environment exploring motion and composition
@@ -50,6 +51,30 @@ Explore the source for an interactive WebGi visualization of the Jiotto Caspita 
 - 🧤 **[Haptic Gloves](https://github.com/sudhir9297/haptic_gloves_unity_v0.1)** - Unity experiment exploring tactile interaction systems
 - 📝 **[Note App](https://github.com/sudhir9297/Note_app_react-django)** - Full-stack notes app with Django backend + React frontend
 
-</details>
+## GitHub Activity
 
-[LinkedIn](https://www.linkedin.com/in/sudhir9297/) · [Bluesky](https://bsky.app/profile/seeon-0.bsky.social) · [X](https://x.com/SeeOn__)
+![GitHub Contribution Graph](https://ghchart.rshah.org/sudhir9297)
+
+
+## What I'm Exploring Now
+
+- Spatial-first web applications  
+- AI + 3D integration workflows  
+- Real-time interactive systems  
+- Immersive product visualization  
+
+## Philosophy
+
+> The browser is becoming a 3D runtime.  
+> AI is becoming the interface layer.
+
+Building at the intersection of both.
+
+## Connect
+
+[![Twitter](https://img.shields.io/badge/-@Seeon__-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/SeeOn__)
+[![Bluesky](https://img.shields.io/badge/-seeon-0?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/seeon-0.bsky.social)
+[![LinkedIn](https://img.shields.io/badge/-Sudhir_Yadav-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudhir9297/)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sudhir9297)
+
+---
